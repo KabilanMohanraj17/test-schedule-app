@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "238199686120",
+    "project_id": "test-schedule-app",
+    "storage_bucket": "test-schedule-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:238199686120:android:b8bc06dac163ee331e5a5d",
+        "android_client_info": {
+          "package_name": "com.example.test_schedule_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAIxaDGYKzwawWyCSGNR3PS0ZvLnwgGBhU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
